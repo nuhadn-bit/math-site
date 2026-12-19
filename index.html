@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الرياضيات في بيتنا… متعة وتعلّم كل يوم</title>
+<meta name="claude:search" content="موقع تعليمي تفاعلي بالعربية لأسر طلاب الصف الثالث الابتدائي. فيه ألعاب جمع وطرح وضرب في متجر صغير، وكسور في المطبخ، وقياس، وميزانية أسرية، ومسابقة وبطاقة إنجاز وصفحة مشاركة. تصميم مرح بألوان وردية وبنفسجية وتركوازية للجوال.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap">
+<style>
+:root{--bg:#fff3fa;--card:#fff;--ink:#2d1b55;--mut:#6b5a8e;--pink:#e6338f;--pur:#6c3fc4;--teal:#0fa5a0;--soft:#f3e9ff;--ok:#128a4a;--bad:#d1304a;--line:#e6d6f7;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1130;--card:#2a1c48;--ink:#f6eeff;--mut:#bfa9e6;--soft:#392760;--line:#4a3578;--ok:#4fd88f;--bad:#ff7a90;--pink:#ff6bb5;--pur:#b79cff;--teal:#3ed6cf}}
+:root[data-theme="dark"]{--bg:#1b1130;--card:#2a1c48;--ink:#f6eeff;--mut:#bfa9e6;--soft:#392760;--line:#4a3578;--ok:#4fd88f;--bad:#ff7a90;--pink:#ff6bb5;--pur:#b79cff;--teal:#3ed6cf}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Baloo Bhaijaan 2','Cairo',Tahoma,'Segoe UI',sans-serif;font-size:17px;line-height:1.7}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:3px solid var(--pink)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:6px 14px}
+.top b{font-size:16px;color:var(--pur)}
+.stars{background:var(--soft);border-radius:20px;padding:0 12px;font-weight:700}
+nav{display:flex;gap:6px;overflow-x:auto;padding:4px 10px 8px;scrollbar-width:none}
+nav button{flex:none;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;border-radius:16px;padding:2px 12px;cursor:pointer}
+nav button.on{background:var(--pur);border-color:var(--pur);color:#fff}
+main{max-width:640px;margin:0 auto;padding:14px}
+h1,h2{margin:0 0 8px;line-height:1.35;color:var(--pur)}
+h1{font-size:28px}h2{font-size:23px}
+p{margin:6px 0}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:14px;margin:12px 0}
+.card.t{border-color:var(--teal)}.card.p{border-color:var(--pink)}
+.btn{display:inline-block;border:0;background:var(--pink);color:#fff;font:inherit;font-weight:700;border-radius:16px;padding:4px 18px;cursor:pointer;text-decoration:none;margin:3px}
+.btn.t{background:var(--teal)}.btn.s{background:var(--soft);color:var(--pur)}
+.btn:focus-visible,nav button:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.chip{border:2px solid var(--line);background:var(--soft);border-radius:14px;padding:2px 10px;font:inherit;color:var(--ink);cursor:pointer}
+.chip.on{border-color:var(--teal);background:var(--teal);color:#fff}
+input[type=text],input[type=number]{font:inherit;font-size:20px;border:2px solid var(--line);border-radius:14px;padding:2px 12px;width:120px;background:var(--card);color:var(--ink);text-align:center}
+input[type=range]{width:100%;accent-color:var(--pink)}
+.fb{min-height:30px;font-weight:700}
+.ok{color:var(--ok)}.bad{color:var(--bad)}
+.opt{display:block;width:100%;text-align:right;margin:6px 0;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;border-radius:14px;padding:3px 14px;cursor:pointer}
+.opt.right{border-color:var(--ok);background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad);color:#fff}
+.bar{display:flex;height:26px;border-radius:13px;overflow:hidden;background:var(--soft)}
+.bar i{display:block;height:100%}
+.fr{display:inline-flex;flex-direction:column;align-items:center;line-height:1.1;font-weight:800;font-size:22px;vertical-align:middle;margin:0 6px}
+.fr span:first-child{border-bottom:3px solid currentColor;padding:0 6px}
+.badge{text-align:center;padding:6px;border-radius:16px;background:var(--soft)}
+.badge.lock{opacity:.35;filter:grayscale(1)}
+.badge big{display:block;font-size:30px}
+svg{max-width:100%;height:auto}
+.pie path{cursor:pointer;stroke:var(--card);stroke-width:3}
+.hero{text-align:center;background:linear-gradient(160deg,#ffd3ec,#d9c7ff 55%,#bff3ee);color:#2d1b55;border-radius:28px;padding:16px 12px}
+.hero h1{color:#4a1f94}
+.hero p{color:#2d1b55}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:no-preference){.card{transition:border-color .2s}}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><b>🧮 الرياضيات في بيتنا</b><span class="stars">⭐ <span id="st">0</span></span></div>
+<nav id="nav"></nav>
+</header>
+<main>
+
+<section id="s-home">
+<div class="hero"><svg id="fam" viewBox="0 0 320 175" role="img" aria-label="أسرة سعيدة: أب وأم وطفل وطفلة"></svg>
+<h1>الرياضيات في بيتنا… متعة وتعلّم كل يوم</h1>
+<p>مبادرة تدعو أسرتك إلى اللعب بالأرقام مع طفلك في الصف الثالث الابتدائي، من المتجر إلى المطبخ إلى ميزانية البيت.</p></div>
+<div class="card"><h2>كيف نبدأ؟</h2>
+<p>اجلسوا معًا خمس دقائق يوميًا. اختر قسمًا، ودع طفلك يقرأ التحدي ويحلّه بنفسه، وشجّعه على شرح طريقته. كل إجابة صحيحة تمنحه ⭐ تتجمع في بطاقة إنجازه.</p>
+<div id="homegrid" class="grid"></div></div>
+<div class="card t" id="stc" hidden><b>📊 إحصائيات الزيارات</b><p id="stt"></p></div>
+</section>
+
+<section id="s-shop" hidden>
+<h2>🛒 متجرنا الصغير</h2>
+<div class="card"><div class="grid" id="shelf"></div></div>
+<div class="row" id="ops"></div>
+<div class="card t"><p id="shq" style="font-size:19px"></p>
+<div class="row"><input id="sha" type="text" inputmode="numeric" aria-label="الإجابة"> <span>ريال</span> <button class="btn" id="shc">تحقق</button> <button class="btn s" id="shn">سؤال جديد</button></div>
+<div class="fb" id="shf"></div></div>
+<div class="card p"><b>تحدٍّ لأسرتك:</b> اذهبوا إلى البقالة وليخمّن طفلكم المجموع قبل الوصول إلى الصندوق، ثم قارنوه بالفاتورة.</div>
+</section>
+
+<section id="s-fractions" hidden>
+<h2>🍕 الكسور في مطبخنا</h2>
+<div class="card t"><p id="frq" style="font-size:19px"></p>
+<div class="row">أجزاء الفطيرة: <span id="dens"></span></div>
+<div style="text-align:center"><svg class="pie" id="pie" viewBox="0 0 220 220" width="230" role="img" aria-label="فطيرة مقسّمة، اضغط على القطع لتلوينها"></svg>
+<div>لوّنت: <span class="fr" id="frv"></span></div></div>
+<div class="row"><button class="btn" id="frc">تحقق</button> <button class="btn s" id="frn">تحدٍّ جديد</button></div>
+<div class="fb" id="frf"></div></div>
+<div class="card p"><b>في المطبخ:</b> اطلب من طفلك أن يملأ كوبًا حتى النصف، ثم الربع، ثم الثلاثة أرباع. أي كوب فيه ماء أكثر؟</div>
+</section>
+
+<section id="s-measure" hidden>
+<h2>📏 مستكشف القياس</h2>
+<div class="card"><p>اضغط على شيء من حولك لتعرف كيف نقيسه:</p><div class="row" id="objs"></div>
+<div class="fb" id="objt" style="margin-top:8px"></div><div class="bar" aria-hidden="true"><i id="objb" style="background:var(--teal);width:0"></i></div></div>
+<div class="card t"><b>1 م = 100 سم &nbsp;·&nbsp; 1 كجم = 1000 جم &nbsp;·&nbsp; 1 لتر = 1000 مل</b></div>
+<h2 style="font-size:19px">اختر الوحدة المناسبة</h2>
+<div class="card p" id="mq"></div>
+</section>
+
+<section id="s-budget" hidden>
+<h2>💰 المحاسب الصغير</h2>
+<div class="card t"><b>ميزانية الشهر</b>
+<p>دخل الأسرة (ريال): <input id="inc" type="number" min="0" step="100" value="6000" inputmode="numeric"></p>
+<div id="sl"></div>
+<div class="bar" id="bb" aria-hidden="true"></div>
+<p class="fb" id="bt"></p></div>
+<div class="card p"><b>سوق المطبخ:</b> معك 50 ريالًا. اختر 4 أشياء أو أكثر دون أن تتجاوز المبلغ.
+<div class="row" id="bk" style="margin:8px 0"></div>
+<p>المجموع: <b id="bs">0</b> · الباقي: <b id="br">50</b> ريال</p><div class="fb" id="bf"></div></div>
+</section>
+
+<section id="s-quiz" hidden>
+<h2>🏆 المسابقة</h2>
+<div class="card p" id="qz"></div>
+</section>
+
+<section id="s-card" hidden>
+<h2>🎖️ بطاقة الإنجاز</h2>
+<div class="card" style="border:4px solid var(--pink);text-align:center">
+<svg id="cav" viewBox="0 0 120 110" width="130"></svg>
+<div class="row" style="justify-content:center" id="avs"></div>
+<p><input id="nm" type="text" placeholder="اسم البطل" maxlength="20" aria-label="اسم الطفل" style="width:200px"></p>
+<h2 id="lv"></h2><p>⭐ <b id="cs">0</b> نجمة</p><p style="font-size:14px;color:var(--mut)">عدد زياراتك لهذا الموقع: <b id="pv">1</b></p>
+<div class="grid" id="bd"></div></div>
+<button class="btn s" id="rs">إعادة البدء</button>
+</section>
+
+<section id="s-share" hidden>
+<h2>💌 شاركونا تجربتكم</h2>
+<div class="card t"><p>جرّبت أسرتك نشاطًا رياضيًا في البيت؟ أخبرونا به عبر النموذج، وقد نعرضه لبقية الأسر.</p>
+<ol><li>صف النشاط الذي قمتم به في سطرين.</li><li>أضف ما أعجب طفلك أو ما وجده صعبًا.</li></ol>
+<a class="btn" id="fl" target="_blank" rel="noopener" hidden>افتح نموذج المشاركة</a>
+</div>
+</section>
+</main>
+
+<script>
+const FORM_URL='https://forms.cloud.microsoft/r/f8mmBw1nq3?origin=lprLink'; // ضع هنا رابط نموذج Google Forms
+const $=id=>document.getElementById(id);
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a, pick=a=>a[rnd(0,a.length-1)];
+const num=s=>parseFloat(String(s).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
+const frac=(a,b)=>`<span class="fr"><span>${a}</span><span>${b}</span></span>`;
+let S={stars:0,b:{},name:'',av:0};
+try{const x=localStorage.getItem('mah');if(x)S=Object.assign(S,JSON.parse(x))}catch(e){}
+const save=()=>{try{localStorage.setItem('mah',JSON.stringify(S))}catch(e){}};
+function award(k,n){S.stars+=n;if(k)S.b[k]=1;save();$('st').textContent=S.stars}
+
+/* characters */
+function person(x,y,s,skin,hair,type,shirt){
+ return `<g transform="translate(${x} ${y}) scale(${s})">${type=='long'?`<rect x="-26" y="-26" width="52" height="56" rx="24" fill="${hair}"/>`:''}
+ <path d="M-30 78 Q-30 38 0 38 Q30 38 30 78Z" fill="${shirt}"/><circle r="25" fill="${skin}"/>
+ <path d="M-26 -2 Q-26 -32 0 -32 Q26 -32 26 -2 Q12 -16 0 -16 Q-12 -16 -26 -2Z" fill="${hair}"/>
+ <circle cx="-9" cy="3" r="3.2" fill="#2d1b55"/><circle cx="9" cy="3" r="3.2" fill="#2d1b55"/>
+ <circle cx="-16" cy="12" r="4" fill="#ff9ccc" opacity=".7"/><circle cx="16" cy="12" r="4" fill="#ff9ccc" opacity=".7"/>
+ <path d="M-8 13 Q0 22 8 13" stroke="#2d1b55" stroke-width="3" fill="none" stroke-linecap="round"/></g>`}
+const AV=[['#f2c29b','#3b2417','short','#0fa5a0'],['#f2c29b','#5a2a14','long','#e6338f'],['#d9a074','#1f1a2e','short','#6c3fc4']];
+$('fam').innerHTML=person(60,55,1.05,'#e8b88e','#2b1d16','short','#6c3fc4')+person(135,55,1.05,'#f2c29b','#4a2a1c','long','#e6338f')+person(212,88,.85,...AV[0].slice(0,3),'#0fa5a0')+person(276,94,.8,'#f2c29b','#5a2a14','long','#ff8fc8')+'<text x="20" y="20" font-size="22">➕</text><text x="285" y="30" font-size="22">✖️</text><text x="165" y="22" font-size="22">½</text>';
+
+/* nav */
+const SEC=[['home','🏠 الرئيسية'],['shop','🛒 المتجر'],['fractions','🍕 الكسور'],['measure','📏 القياس'],['budget','💰 الميزانية'],['quiz','🏆 المسابقة'],['card','🎖️ إنجازي'],['share','💌 شاركنا']];
+SEC.forEach(([k,t])=>{const b=document.createElement('button');b.textContent=t;b.dataset.k=k;b.onclick=()=>{location.hash=k};$('nav').appendChild(b)});
+$('homegrid').innerHTML=SEC.slice(1).map(([k,t])=>`<a class="btn ${k=='card'?'t':''}" href="#${k}">${t}</a>`).join('');
+function route(){let k=location.hash.slice(1);if(!SEC.some(s=>s[0]==k))k='home';
+ SEC.forEach(s=>$('s-'+s[0]).hidden=s[0]!=k);
+ document.querySelectorAll('nav button').forEach(b=>{b.classList.toggle('on',b.dataset.k==k);if(b.dataset.k==k)b.scrollIntoView({inline:'center',block:'nearest'})});
+ if(k=='card')card();window.scrollTo(0,0)}
+addEventListener('hashchange',route);
+
+/* shop */
+const IT=[['🍎','التفاح',3],['🥛','الحليب',5],['🍞','الخبز',2],['🍌','الموز',4],['🧃','العصير',6],['🍪','البسكويت',7]];
+$('shelf').innerHTML=IT.map(i=>`<div class="badge">${i[0]}<br>${i[1]}<br><b>${i[2]} ريال</b></div>`).join('');
+let op='add',ans=0,eq='';
+[['add','➕ جمع'],['sub','➖ طرح'],['mul','✖️ ضرب']].forEach(([k,t])=>{const b=document.createElement('button');b.className='chip'+(k=='add'?' on':'');b.textContent=t;b.onclick=()=>{op=k;[...$('ops').children].forEach(c=>c.classList.toggle('on',c==b));newQ()};$('ops').appendChild(b)});
+function newQ(){const a=pick(IT);const b=pick(IT.filter(x=>x!=a));let q;
+ if(op=='add'){ans=a[2]+b[2];eq=`${a[2]} + ${b[2]} = ${ans}`;q=`سعر ${a[1]} ${a[2]} ريال، وسعر ${b[1]} ${b[2]} ريال. كم تدفع لشرائهما معًا؟`}
+ else if(op=='sub'){const m=pick([20,50,100]);ans=m-a[2];eq=`${m} − ${a[2]} = ${ans}`;q=`معك ${m} ريال، واشتريت ${a[1]} بسعر ${a[2]} ريال. كم يتبقى معك؟`}
+ else{const n=rnd(3,9);ans=n*a[2];eq=`${n} × ${a[2]} = ${ans}`;q=`سعر ${a[1]} ${a[2]} ريال للقطعة الواحدة. كم تدفع لشراء ${n} قطع؟`}
+ $('shq').textContent=q;$('sha').value='';$('shf').textContent=''}
+$('shc').onclick=()=>{const v=num($('sha').value);if(isNaN(v)){$('shf').innerHTML='اكتب رقمًا أولًا.';return}
+ if(v==ans){$('shf').innerHTML=`<span class="ok">🎉 أحسنت! ${eq} (+1 ⭐)</span>`;award('shop',1)}
+ else $('shf').innerHTML=`<span class="bad">قريب! فكّر مرة أخرى. الحل الصحيح: ${eq}</span>`};
+$('shn').onclick=newQ;newQ();
+
+/* fractions */
+const D=[2,3,4,6,8];let den=4,sel=new Set(),tn=1,td=2;
+D.forEach(d=>{const b=document.createElement('button');b.className='chip';b.textContent=d;b.dataset.d=d;b.onclick=()=>{den=d;sel=new Set();pie()};$('dens').appendChild(b)});
+function pie(){let h='';for(let i=0;i<den;i++){const a0=i*2*Math.PI/den-Math.PI/2,a1=(i+1)*2*Math.PI/den-Math.PI/2,p=t=>[110+100*Math.cos(t),110+100*Math.sin(t)];
+  const[x0,y0]=p(a0),[x1,y1]=p(a1);h+=`<path data-i="${i}" d="M110 110L${x0} ${y0}A100 100 0 0 1 ${x1} ${y1}Z" fill="${sel.has(i)?'#e6338f':'#ffd9a8'}"/>`}
+ $('pie').innerHTML=h;$('pie').querySelectorAll('path').forEach(p=>p.onclick=()=>{const i=+p.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);pie()});
+ $('frv').innerHTML=`<span>${sel.size}</span><span>${den}</span>`;
+ [...$('dens').children].forEach(c=>c.classList.toggle('on',c.dataset.d==den))}
+function newF(){td=pick([2,3,4,6,8]);tn=rnd(1,td-1);sel=new Set();den=pick(D);pie();$('frq').innerHTML=`أكلت الأسرة ${frac(tn,td)} من الفطيرة. لوّن ما أكلته الأسرة.`;$('frf').textContent=''}
+$('frc').onclick=()=>{if(sel.size*td==tn*den){$('frf').innerHTML='<span class="ok">🎉 صحيح! (+1 ⭐)</span>';award('fractions',1)}
+ else $('frf').innerHTML=`<span class="bad">لم يتطابق بعد. تذكّر: المقام هو عدد الأجزاء كلها، والبسط هو الأجزاء الملوّنة.</span>`};
+$('frn').onclick=newF;newF();
+
+/* quiz engine */
+function runQuiz(el,qs,key){let i=0,sc=0,log=[];
+ function show(){if(i>=qs.length)return end();const q=qs[i];
+  el.innerHTML=`<p>السؤال ${i+1} من ${qs.length}</p><p style="font-size:19px"><b>${q.q}</b></p>`+q.o.map((o,j)=>`<button class="opt" data-j="${j}">${o}</button>`).join('')+'<div class="fb" id="qf"></div>';
+  el.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;const ok=j==q.a;
+   el.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(+x.dataset.j==q.a)x.classList.add('right')});
+   if(!ok)b.classList.add('wrong');if(ok)sc++;log.push([q,ok]);
+   el.querySelector('#qf').innerHTML=`<span class="${ok?'ok':'bad'}">${ok?'🎉 إجابة صحيحة!':'ليست هذه. الإجابة الصحيحة باللون الأخضر.'}</span><br>${q.e}<br><button class="btn t" id="nx">${i+1<qs.length?'التالي':'النتيجة'}</button>`;
+   el.querySelector('#nx').onclick=()=>{i++;show()}})}
+ function end(){award(sc>=Math.ceil(qs.length*.6)?key:null,sc);
+  el.innerHTML=`<h2>نتيجتك ${sc} من ${qs.length} ${sc==qs.length?'🏅':'👏'}</h2><p>حصلت على ${sc} ⭐. هذه الإجابات الصحيحة:</p>`+log.map(([q,ok])=>`<p>${ok?'✅':'❌'} ${q.q}<br><b class="ok">← ${q.o[q.a]}</b></p>`).join('')+'<button class="btn" id="rp">العب مرة أخرى</button>';
+  el.querySelector('#rp').onclick=()=>{i=0;sc=0;log=[];show()}}
+ show()}
+runQuiz($('mq'),[
+ {q:'ما الوحدة المناسبة لقياس طول الفصل؟',o:['سم','م','كجم','لتر'],a:1,e:'الفصل طويل، فنقيسه بالمتر.'},
+ {q:'ما الوحدة المناسبة لقياس وزن حقيبتك؟',o:['كجم','م','مل','سم'],a:0,e:'الوزن يُقاس بالكيلوجرام أو الجرام.'},
+ {q:'ما الأنسب لقياس الماء في زجاجة صغيرة؟',o:['كجم','سم','مل','م'],a:2,e:'السوائل تُقاس باللتر أو المليلتر.'},
+ {q:'ما الأنسب لقياس طول قلم الرصاص؟',o:['كم','سم','لتر','جم'],a:1,e:'القلم قصير، فنقيسه بالسنتيمتر.'},
+ {q:'كم سنتيمترًا في المتر الواحد؟',o:['10','1000','100','50'],a:2,e:'1 م = 100 سم.'}],'measure');
+runQuiz($('qz'),[
+ {q:'7 × 6 = ؟',o:['36','42','48','54'],a:1,e:'6 مرات 7 تساوي 42.'},
+ {q:'معك 50 ريالًا، واشتريت حليبًا بـ 18 ريالًا. كم يتبقى؟',o:['28','38','32','68'],a:2,e:'50 − 18 = 32.'},
+ {q:'أي الكسرين أكبر: ½ أم ¼؟',o:['¼','½','متساويان','لا نعرف'],a:1,e:'نصف الفطيرة أكبر من ربعها.'},
+ {q:'قُطعت كعكة إلى 8 أجزاء وأكلنا 3. ما الكسر الذي أكلناه؟',o:['8/3','3/5','3/8','5/8'],a:2,e:'البسط 3 (المأكول) والمقام 8 (كل الأجزاء).'},
+ {q:'ما الوحدة الأنسب لوزن بطيخة؟',o:['سم','دقيقة','لتر','كجم'],a:3,e:'البطيخة تُوزن بالكيلوجرام.'},
+ {q:'ميزانية البيت 1000 ريال: الطعام 400 والفواتير 300. كم يتبقى؟',o:['300','400','700','200'],a:0,e:'400 + 300 = 700، ثم 1000 − 700 = 300.'},
+ {q:'ثلاث علب عصير، سعر العلبة 6 ريالات. كم المجموع؟',o:['9','12','24','18'],a:3,e:'3 × 6 = 18.'},
+ {q:'كم دقيقة في نصف الساعة؟',o:['30','15','60','45'],a:0,e:'الساعة 60 دقيقة ونصفها 30.'}],'quiz');
+
+/* measure objects */
+[['✏️ قلم','طوله نحو 15 سم',15],['🚪 الباب','ارتفاعه نحو 2 م',70],['🎒 الحقيبة','وزنها نحو 3 كجم',30],['🥤 كأس','يتسع لنحو 250 مل',25],['🍼 زجاجة ماء كبيرة','تتسع لنحو 1.5 لتر',45],['🛏️ السرير','طوله نحو 2 م',70]].forEach(([n,t,w])=>{
+ const b=document.createElement('button');b.className='chip';b.textContent=n;b.onclick=()=>{$('objt').textContent=n+': '+t;$('objb').style.width=w+'%';award('measure',0)};$('objs').appendChild(b)});
+
+/* budget */
+const CAT=[['🍚 الطعام','#e6338f',2000],['💡 الفواتير','#6c3fc4',1200],['🏦 الادخار','#0fa5a0',600],['🎈 الترفيه','#ffb020',400]];
+$('sl').innerHTML=CAT.map((c,i)=>`<label>${c[0]}: <b id="v${i}"></b> ريال<input type="range" min="0" max="6000" step="50" value="${c[2]}" data-i="${i}"></label>`).join('');
+function bud(){const inc=Math.max(0,+$('inc').value||0);let t=0;const v=[...$('sl').querySelectorAll('input')].map(r=>+r.value);
+ v.forEach((x,i)=>{t+=x;$('v'+i).textContent=x});
+ $('bb').innerHTML=v.map((x,i)=>`<i style="width:${inc?Math.min(100,x/inc*100):0}%;background:${CAT[i][1]}"></i>`).join('');
+ const r=inc-t;$('bt').innerHTML=r<0?`<span class="bad">تجاوزتم الدخل بمقدار ${-r} ريال. قلّلوا مصروفًا.</span>`:`<span class="ok">المتبقي ${r} ريال. ${v[2]>=inc*.1?'ممتاز! الادخار 10% أو أكثر ✔':'حاولوا ادخار 10% من الدخل على الأقل.'}</span>`}
+$('sl').oninput=bud;$('inc').oninput=bud;bud();
+const BK=[['🍅 طماطم',8],['🍗 دجاج',22],['🍚 أرز',15],['🥚 بيض',12],['🧀 جبن',10],['🥛 لبن',6]];let bs=new Set();
+BK.forEach((x,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=`${x[0]} ${x[1]}`;b.onclick=()=>{bs.has(i)?bs.delete(i):bs.add(i);b.classList.toggle('on');bk()};$('bk').appendChild(b)});
+function bk(){let t=0;bs.forEach(i=>t+=BK[i][1]);$('bs').textContent=t;$('br').textContent=50-t;
+ if(t>50)$('bf').innerHTML='<span class="bad">تجاوزت 50 ريالًا! أزل شيئًا.</span>';
+ else if(bs.size>=4){$('bf').innerHTML='<span class="ok">🎉 ميزانية ناجحة! (+2 ⭐)</span>';if(!S.b.budget)award('budget',2)}
+ else $('bf').textContent=''}
+
+/* card */
+function card(){$('cs').textContent=S.stars;$('lv').textContent=($('nm').value||'البطل')+' — '+(S.stars<5?'مبتدئ':S.stars<12?'نجم صاعد':'بطل الرياضيات');
+ const a=AV[S.av];$('cav').innerHTML=person(60,45,1,a[0],a[1],a[2],a[3]);
+ [...$('avs').children].forEach((c,i)=>c.classList.toggle('on',i==S.av));
+ $('bd').innerHTML=[['shop','🛒','المتجر'],['fractions','🍕','الكسور'],['measure','📏','القياس'],['budget','💰','الميزانية'],['quiz','🏆','المسابقة']].map(([k,e,t])=>`<div class="badge ${S.b[k]?'':'lock'}"><big>${e}</big>${t}</div>`).join('')}
+['👦','👧','🧒'].forEach((e,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=e;b.onclick=()=>{S.av=i;save();card()};$('avs').appendChild(b)});
+$('nm').value=S.name;$('nm').oninput=()=>{S.name=$('nm').value;save();card()};
+$('rs').onclick=()=>{S={stars:0,b:{},name:'',av:0};save();$('nm').value='';$('st').textContent=0;card()};
+
+/* share */
+if(FORM_URL){$('fl').href=FORM_URL;$('fl').hidden=false}
+let pv=1;try{pv=(+localStorage.getItem('mah_v')||0)+1;localStorage.setItem('mah_v',pv)}catch(e){}
+$('pv').textContent=pv;
+(async()=>{try{if(!window.claude)return;const user=await claude.use('user'),db=await claude.use('db');if(!db||!user)return;
+ const id=await user.id(),mine=db.doc('visits/'+id),s=await mine.get();
+ await mine.set({n:(s.exists?(s.data().n||0):0)+1});
+ if(await user.isOwner()){const all=await db.collection('visits').get();let t=0;all.docs.forEach(d=>t+=d.data().n||0);
+  $('stt').textContent='إجمالي الزيارات المسجلة: '+t+' من '+all.docs.length+' شخص أو جهاز مسجّل الدخول';$('stc').hidden=false}
+}catch(e){}})();
+$('st').textContent=S.stars;route();
+</script>
+</body>
+</html>
